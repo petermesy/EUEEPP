@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "generated_at": "2026-12-09T09:01:26.548303+00:00",
+  "summary": {
+    "subjects": 4,
+    "exams": 12,
+    "questions": 713,
+    "expected_questions": 713,
+    "explicit_source_gaps": 4,
+    "missing_or_invalid_images": 0,
+    "embedded_records": 709,
+    "embedding_validation": "passed",
+    "embedding_dimensions_valid": true,
+    "embedding_hashes_valid": true,
+    "keyword_sample_searches": 12,
+    "semantic_sample_searches": 12
+  },
+  "failures": []
+}

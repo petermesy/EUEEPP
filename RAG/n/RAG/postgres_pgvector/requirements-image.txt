@@ -1,0 +1,4 @@
+-r requirements.txt
+Pillow>=10.3,<13
+torch>=2.2
+transformers>=4.45,<6

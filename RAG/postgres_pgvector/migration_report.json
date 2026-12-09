@@ -1,0 +1,795 @@
+{
+  "report_version": 1,
+  "status": "migration_applied",
+  "mode": "apply",
+  "database_connected": true,
+  "database_rows_inserted": 0,
+  "embedding_api_called": false,
+  "source_root": "/home/insa_da/Downloads/pr/EUEEPP/RAG",
+  "requested_years": [
+    2016,
+    2017,
+    2018
+  ],
+  "requested_subjects": [
+    "Chemistry",
+    "Mathematics",
+    "Physics",
+    "Scholastic Aptitude"
+  ],
+  "source_inventory": {
+    "jsonl_files_discovered": 32,
+    "nonempty_jsonl_lines_discovered": 2176,
+    "selected_source_files": 12,
+    "candidate_selection": [
+      {
+        "subject": "Chemistry",
+        "year": 2016,
+        "selected": "2016_chemistry_questions.jsonl",
+        "selected_records": 60,
+        "candidates": [
+          {
+            "file": "2016_chemistry_questions.jsonl",
+            "record_count": 60,
+            "completeness_score": [
+              60,
+              60,
+              60,
+              60,
+              60,
+              1,
+              -1
+            ],
+            "selected": true
+          },
+          {
+            "file": "jsonl_questions/2016/2016_chemistry_questions.jsonl",
+            "record_count": 60,
+            "completeness_score": [
+              60,
+              60,
+              60,
+              60,
+              60,
+              1,
+              -3
+            ],
+            "selected": false
+          }
+        ]
+      },
+      {
+        "subject": "Chemistry",
+        "year": 2017,
+        "selected": "2017_chemistry_questions.jsonl",
+        "selected_records": 60,
+        "candidates": [
+          {
+            "file": "2017_chemistry_questions.jsonl",
+            "record_count": 60,
+            "completeness_score": [
+              60,
+              59,
+              60,
+              60,
+              60,
+              2,
+              -1
+            ],
+            "selected": true
+          },
+          {
+            "file": "jsonl_questions/2017/2017_chemistry_questions.jsonl",
+            "record_count": 60,
+            "completeness_score": [
+              60,
+              59,
+              60,
+              60,
+              60,
+              2,
+              -3
+            ],
+            "selected": false
+          }
+        ]
+      },
+      {
+        "subject": "Chemistry",
+        "year": 2018,
+        "selected": "2018_chemistry_questions.jsonl",
+        "selected_records": 60,
+        "candidates": [
+          {
+            "file": "2018_chemistry_questions.jsonl",
+            "record_count": 60,
+            "completeness_score": [
+              60,
+              60,
+              60,
+              60,
+              60,
+              0,
+              -1
+            ],
+            "selected": true
+          },
+          {
+            "file": "jsonl_questions/2018/2018_chemistry_questions.jsonl",
+            "record_count": 60,
+            "completeness_score": [
+              60,
+              60,
+              60,
+              60,
+              60,
+              0,
+              -3
+            ],
+            "selected": false
+          }
+        ]
+      },
+      {
+        "subject": "Mathematics",
+        "year": 2016,
+        "selected": "2016_mathematics_questions.jsonl",
+        "selected_records": 60,
+        "candidates": [
+          {
+            "file": "2016_mathematics_questions.jsonl",
+            "record_count": 60,
+            "completeness_score": [
+              60,
+              60,
+              60,
+              0,
+              0,
+              0,
+              -1
+            ],
+            "selected": true
+          },
+          {
+            "file": "jsonl_questions/2016/2016_mathematics_questions.jsonl",
+            "record_count": 60,
+            "completeness_score": [
+              60,
+              60,
+              60,
+              0,
+              0,
+              0,
+              -3
+            ],
+            "selected": false
+          }
+        ]
+      },
+      {
+        "subject": "Mathematics",
+        "year": 2017,
+        "selected": "2017_mathematics_questions.jsonl",
+        "selected_records": 60,
+        "candidates": [
+          {
+            "file": "2017_mathematics_questions.jsonl",
+            "record_count": 60,
+            "completeness_score": [
+              60,
+              59,
+              60,
+              0,
+              0,
+              0,
+              -1
+            ],
+            "selected": true
+          },
+          {
+            "file": "jsonl_questions/2017/2017_mathematics_questions.jsonl",
+            "record_count": 60,
+            "completeness_score": [
+              60,
+              59,
+              60,
+              0,
+              0,
+              0,
+              -3
+            ],
+            "selected": false
+          }
+        ]
+      },
+      {
+        "subject": "Mathematics",
+        "year": 2018,
+        "selected": "2018_mathematics_questions.jsonl",
+        "selected_records": 60,
+        "candidates": [
+          {
+            "file": "2018_mathematics_questions.jsonl",
+            "record_count": 60,
+            "completeness_score": [
+              60,
+              60,
+              60,
+              0,
+              0,
+              0,
+              -1
+            ],
+            "selected": true
+          },
+          {
+            "file": "jsonl_questions/2018/2018_mathematics_questions.jsonl",
+            "record_count": 60,
+            "completeness_score": [
+              60,
+              60,
+              60,
+              0,
+              0,
+              0,
+              -3
+            ],
+            "selected": false
+          }
+        ]
+      },
+      {
+        "subject": "Physics",
+        "year": 2016,
+        "selected": "2016_physics_questions.jsonl",
+        "selected_records": 60,
+        "candidates": [
+          {
+            "file": "2016_physics_questions.jsonl",
+            "record_count": 60,
+            "completeness_score": [
+              60,
+              60,
+              60,
+              60,
+              60,
+              2,
+              -1
+            ],
+            "selected": true
+          },
+          {
+            "file": "jsonl_questions/2016/2016_physics_questions.jsonl",
+            "record_count": 60,
+            "completeness_score": [
+              60,
+              60,
+              60,
+              0,
+              0,
+              0,
+              -3
+            ],
+            "selected": false
+          }
+        ]
+      },
+      {
+        "subject": "Physics",
+        "year": 2017,
+        "selected": "2017_physics_questions.jsonl",
+        "selected_records": 60,
+        "candidates": [
+          {
+            "file": "2017_physics_questions.jsonl",
+            "record_count": 60,
+            "completeness_score": [
+              60,
+              60,
+              60,
+              60,
+              60,
+              0,
+              -1
+            ],
+            "selected": true
+          },
+          {
+            "file": "jsonl_questions/2017/2017_physics_questions.jsonl",
+            "record_count": 60,
+            "completeness_score": [
+              60,
+              60,
+              60,
+              0,
+              0,
+              0,
+              -3
+            ],
+            "selected": false
+          }
+        ]
+      },
+      {
+        "subject": "Physics",
+        "year": 2018,
+        "selected": "2018_physics_questions.jsonl",
+        "selected_records": 60,
+        "candidates": [
+          {
+            "file": "2018_physics_questions.jsonl",
+            "record_count": 60,
+            "completeness_score": [
+              60,
+              60,
+              60,
+              60,
+              60,
+              1,
+              -1
+            ],
+            "selected": true
+          },
+          {
+            "file": "jsonl_questions/2018/2018_physics_questions.jsonl",
+            "record_count": 60,
+            "completeness_score": [
+              60,
+              60,
+              60,
+              0,
+              0,
+              0,
+              -3
+            ],
+            "selected": false
+          }
+        ]
+      },
+      {
+        "subject": "Scholastic Aptitude",
+        "year": 2016,
+        "selected": "2016_Aptitude-Entrance-Exam.jsonl",
+        "selected_records": 56,
+        "candidates": [
+          {
+            "file": "2016_Aptitude-Entrance-Exam.jsonl",
+            "record_count": 56,
+            "completeness_score": [
+              56,
+              54,
+              56,
+              56,
+              56,
+              8,
+              -1
+            ],
+            "selected": true
+          },
+          {
+            "file": "jsonl_questions/2016/2016_Aptitude-Entrance-Exam.jsonl",
+            "record_count": 56,
+            "completeness_score": [
+              56,
+              54,
+              56,
+              0,
+              0,
+              0,
+              -3
+            ],
+            "selected": false
+          }
+        ]
+      },
+      {
+        "subject": "Scholastic Aptitude",
+        "year": 2017,
+        "selected": "2017_Aptitude-Entrance-Exam.jsonl",
+        "selected_records": 60,
+        "candidates": [
+          {
+            "file": "2017_Aptitude-Entrance-Exam.jsonl",
+            "record_count": 60,
+            "completeness_score": [
+              60,
+              58,
+              60,
+              60,
+              60,
+              6,
+              -1
+            ],
+            "selected": true
+          },
+          {
+            "file": "jsonl_questions/2017/2017_Aptitude-Entrance-Exam.jsonl",
+            "record_count": 60,
+            "completeness_score": [
+              60,
+              58,
+              60,
+              0,
+              0,
+              0,
+              -3
+            ],
+            "selected": false
+          },
+          {
+            "file": "2017_Scholastic_Aptitude.jsonl",
+            "record_count": 60,
+            "completeness_score": [
+              60,
+              0,
+              0,
+              0,
+              0,
+              0,
+              -1
+            ],
+            "selected": false
+          }
+        ]
+      },
+      {
+        "subject": "Scholastic Aptitude",
+        "year": 2018,
+        "selected": "2018_Aptitude-Entrance-Exam.jsonl",
+        "selected_records": 53,
+        "candidates": [
+          {
+            "file": "2018_Aptitude-Entrance-Exam.jsonl",
+            "record_count": 53,
+            "completeness_score": [
+              53,
+              50,
+              53,
+              53,
+              53,
+              3,
+              -1
+            ],
+            "selected": true
+          },
+          {
+            "file": "jsonl_questions/2018/2018_Aptitude-Entrance-Exam.jsonl",
+            "record_count": 53,
+            "completeness_score": [
+              53,
+              50,
+              53,
+              0,
+              0,
+              0,
+              -3
+            ],
+            "selected": false
+          }
+        ]
+      }
+    ],
+    "malformed_out_of_scope_lines": 0,
+    "source_records_selected": 709,
+    "explicit_source_gap_records": 4,
+    "expected_question_rows": 713,
+    "exam_rows": 12,
+    "subject_rows": 4,
+    "records_skipped_by_scope_or_duplicate_candidates": 1467
+  },
+  "validation": {
+    "invalid_json_lines": 0,
+    "missing_question_identifiers": 0,
+    "duplicate_question_numbers_within_exam": 0,
+    "duplicate_question_ids_within_exam": 0,
+    "invalid_choice_labels": 0,
+    "invalid_non_null_answers": 0,
+    "referenced_image_paths": 529,
+    "referenced_images_missing": 0,
+    "referenced_images_invalid_png": 0,
+    "all_png_files_discovered": 709,
+    "source_records_without_image_path": 180,
+    "postgres_nul_codepoints_escaped": 7
+  },
+  "normalizations": {
+    "postgres_nul_escape": {
+      "affected_records": 5,
+      "affected_fields": 6,
+      "escaped_codepoints": 7,
+      "fields": [
+        {
+          "subject": "Mathematics",
+          "year": 2018,
+          "question_number": 20,
+          "field_path": "choices.B",
+          "count": 1
+        },
+        {
+          "subject": "Mathematics",
+          "year": 2018,
+          "question_number": 20,
+          "field_path": "choices.D",
+          "count": 2
+        },
+        {
+          "subject": "Mathematics",
+          "year": 2018,
+          "question_number": 52,
+          "field_path": "question_text",
+          "count": 1
+        },
+        {
+          "subject": "Physics",
+          "year": 2016,
+          "question_number": 35,
+          "field_path": "question_text",
+          "count": 1
+        },
+        {
+          "subject": "Physics",
+          "year": 2017,
+          "question_number": 59,
+          "field_path": "question_text",
+          "count": 1
+        },
+        {
+          "subject": "Scholastic Aptitude",
+          "year": 2018,
+          "question_number": 37,
+          "field_path": "choices.D",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "exam_counts": [
+    {
+      "subject": "Chemistry",
+      "year": 2016,
+      "records": 60,
+      "source_gaps": 0,
+      "answers_missing": 0,
+      "explanations_missing": 0,
+      "passages_missing_or_unavailable": 60,
+      "manual_review": 1,
+      "blank_question_text": 0,
+      "image_paths": 60,
+      "source_jsonl": "2016_chemistry_questions.jsonl",
+      "source_pdf": "asset/2016/2016-Chemistry-Entrance-Exam.pdf",
+      "source_sha256": "a951392f7423afcc076f49f85c2e13e4b10b616077964aea236c744065dfb1ce"
+    },
+    {
+      "subject": "Chemistry",
+      "year": 2017,
+      "records": 60,
+      "source_gaps": 0,
+      "answers_missing": 1,
+      "explanations_missing": 0,
+      "passages_missing_or_unavailable": 60,
+      "manual_review": 2,
+      "blank_question_text": 0,
+      "image_paths": 60,
+      "source_jsonl": "2017_chemistry_questions.jsonl",
+      "source_pdf": "asset/2017/2017-Chemistry-Entrance-Exam.pdf",
+      "source_sha256": "300b01a9cd305613c2c4d0196cf868060a6e79d2dc249f23bcdfdee3d0940a1b"
+    },
+    {
+      "subject": "Chemistry",
+      "year": 2018,
+      "records": 60,
+      "source_gaps": 0,
+      "answers_missing": 0,
+      "explanations_missing": 0,
+      "passages_missing_or_unavailable": 60,
+      "manual_review": 0,
+      "blank_question_text": 0,
+      "image_paths": 60,
+      "source_jsonl": "2018_chemistry_questions.jsonl",
+      "source_pdf": "asset/2018/2018-Chemistry-Entrance-Exam.pdf",
+      "source_sha256": "2ede4481c802fac34401d7a3d2cf1f8aa7d3905060b63aa3801ed1ee12239c02"
+    },
+    {
+      "subject": "Mathematics",
+      "year": 2016,
+      "records": 60,
+      "source_gaps": 0,
+      "answers_missing": 0,
+      "explanations_missing": 0,
+      "passages_missing_or_unavailable": 60,
+      "manual_review": 0,
+      "blank_question_text": 0,
+      "image_paths": 0,
+      "source_jsonl": "2016_mathematics_questions.jsonl",
+      "source_pdf": "asset/2016/2016-Mathematics-Entrance-Exam.pdf",
+      "source_sha256": "2e3effb4179e30211993768c272620beadc59db4097f14aa08476a764a3de101"
+    },
+    {
+      "subject": "Mathematics",
+      "year": 2017,
+      "records": 60,
+      "source_gaps": 0,
+      "answers_missing": 1,
+      "explanations_missing": 0,
+      "passages_missing_or_unavailable": 60,
+      "manual_review": 0,
+      "blank_question_text": 0,
+      "image_paths": 0,
+      "source_jsonl": "2017_mathematics_questions.jsonl",
+      "source_pdf": "asset/2017/2017-Mathematics-Entrance-Exam.pdf",
+      "source_sha256": "7e9bd1e212f5c0ccd0b30082814fa1c6daaa697e69f98cb1241ad9818b4dd947"
+    },
+    {
+      "subject": "Mathematics",
+      "year": 2018,
+      "records": 60,
+      "source_gaps": 0,
+      "answers_missing": 0,
+      "explanations_missing": 0,
+      "passages_missing_or_unavailable": 60,
+      "manual_review": 0,
+      "blank_question_text": 0,
+      "image_paths": 0,
+      "source_jsonl": "2018_mathematics_questions.jsonl",
+      "source_pdf": "asset/2018/2018-Mathematics-Entrance-Exam.pdf",
+      "source_sha256": "99ce642c7ac99fbc5ad2c99c6511f9fc1d4b1d186ef49f774528aa8fa226e460"
+    },
+    {
+      "subject": "Physics",
+      "year": 2016,
+      "records": 60,
+      "source_gaps": 0,
+      "answers_missing": 0,
+      "explanations_missing": 0,
+      "passages_missing_or_unavailable": 60,
+      "manual_review": 2,
+      "blank_question_text": 0,
+      "image_paths": 60,
+      "source_jsonl": "2016_physics_questions.jsonl",
+      "source_pdf": "asset/2016/2016-Physics-Entrance-Exam.pdf",
+      "source_sha256": "2fa9b724446191dd08e1c4723d6b9f925779de801452ccc6e5c05708f8c87f84"
+    },
+    {
+      "subject": "Physics",
+      "year": 2017,
+      "records": 60,
+      "source_gaps": 0,
+      "answers_missing": 0,
+      "explanations_missing": 0,
+      "passages_missing_or_unavailable": 60,
+      "manual_review": 0,
+      "blank_question_text": 0,
+      "image_paths": 60,
+      "source_jsonl": "2017_physics_questions.jsonl",
+      "source_pdf": "asset/2017/2017-Physics-Entrance-Exam.pdf",
+      "source_sha256": "24a886e753152421d22f770bafb38c6c76d742f7df073aa58fab6e037a309515"
+    },
+    {
+      "subject": "Physics",
+      "year": 2018,
+      "records": 60,
+      "source_gaps": 0,
+      "answers_missing": 0,
+      "explanations_missing": 0,
+      "passages_missing_or_unavailable": 60,
+      "manual_review": 1,
+      "blank_question_text": 0,
+      "image_paths": 60,
+      "source_jsonl": "2018_physics_questions.jsonl",
+      "source_pdf": "asset/2018/2018-Physics-Entrance-Exam.pdf",
+      "source_sha256": "0725355eac5c8a3da24c5a542b00dc3350fa1f35da8b7d68965cbcc1d862f70d"
+    },
+    {
+      "subject": "Scholastic Aptitude",
+      "year": 2016,
+      "records": 56,
+      "source_gaps": 4,
+      "answers_missing": 2,
+      "explanations_missing": 0,
+      "passages_missing_or_unavailable": 52,
+      "manual_review": 8,
+      "blank_question_text": 1,
+      "image_paths": 56,
+      "source_jsonl": "2016_Aptitude-Entrance-Exam.jsonl",
+      "source_pdf": "asset/2016/2016-Aptitude-Entrance-Exam.pdf",
+      "source_sha256": "7aa417c8354789eae0f04dde35bbef37dbe1eaafd5620106f28444608c0c125f"
+    },
+    {
+      "subject": "Scholastic Aptitude",
+      "year": 2017,
+      "records": 60,
+      "source_gaps": 0,
+      "answers_missing": 2,
+      "explanations_missing": 0,
+      "passages_missing_or_unavailable": 52,
+      "manual_review": 6,
+      "blank_question_text": 8,
+      "image_paths": 60,
+      "source_jsonl": "2017_Aptitude-Entrance-Exam.jsonl",
+      "source_pdf": "asset/2017/2017-Aptitude-Entrance-Exam.pdf",
+      "source_sha256": "3b5e222c031d62fb60fcc01de2846e0f98337ed48535380bdc22b78e59e08d73"
+    },
+    {
+      "subject": "Scholastic Aptitude",
+      "year": 2018,
+      "records": 53,
+      "source_gaps": 0,
+      "answers_missing": 3,
+      "explanations_missing": 0,
+      "passages_missing_or_unavailable": 46,
+      "manual_review": 3,
+      "blank_question_text": 0,
+      "image_paths": 53,
+      "source_jsonl": "2018_Aptitude-Entrance-Exam.jsonl",
+      "source_pdf": "asset/2018/2018-Aptitude-Entrance-Exam.pdf",
+      "source_sha256": "e68be98cfdc055558ed310fd568bb1ca3b72d0f8a0e4a9956775912b84736616"
+    }
+  ],
+  "aggregate_counts": {
+    "source_questions": 709,
+    "explicit_source_gaps": 4,
+    "expected_questions": 713,
+    "missing_answers": 9,
+    "missing_explanations": 0,
+    "missing_passages": 690,
+    "manual_review_records": 23,
+    "missing_or_invalid_images": 0,
+    "records_skipped": 1467,
+    "records_without_image_path": 180,
+    "records_embedded": 0,
+    "questions_migrated": 0,
+    "unchanged_records": 713,
+    "manual_review_records_including_gaps": 27,
+    "postgres_nul_codepoints_escaped": 7,
+    "failures": 0
+  },
+  "source_gaps": [
+    {
+      "subject": "Scholastic Aptitude",
+      "year": 2016,
+      "question_number": 19,
+      "source_notice": "Items 19-22 are absent from the supplied source scan."
+    },
+    {
+      "subject": "Scholastic Aptitude",
+      "year": 2016,
+      "question_number": 20,
+      "source_notice": "Items 19-22 are absent from the supplied source scan."
+    },
+    {
+      "subject": "Scholastic Aptitude",
+      "year": 2016,
+      "question_number": 21,
+      "source_notice": "Items 19-22 are absent from the supplied source scan."
+    },
+    {
+      "subject": "Scholastic Aptitude",
+      "year": 2016,
+      "question_number": 22,
+      "source_notice": "Items 19-22 are absent from the supplied source scan."
+    }
+  ],
+  "disclosures": [
+    "The 2017_Scholastic_Aptitude alternate was excluded; 58 of 60 records match the selected rich source by stem and choices, and 2 choice sets differ. The alternate contains no answer or explanation values.",
+    "2018 Scholastic Aptitude source records are contiguous through Q53; no trailing source-gap records are inferred.",
+    "No separate answer-confidence/uncertainty field or uncertainty wording was found in the selected aptitude records; answer and manual-review values are preserved as supplied.",
+    "180 Mathematics records have no complete-question PNG path in the supplied source; image_path remains null.",
+    "PostgreSQL-incompatible U+0000 characters are reversibly represented as the literal \\u0000 in database-bound values; original JSONL files are unchanged."
+  ],
+  "database_migration": {
+    "required": true,
+    "attempted": true,
+    "inserted": true
+  },
+  "database_question_rows": 713,
+  "migration_result": {
+    "subjects_migrated": 4,
+    "exams_migrated": 12,
+    "questions_migrated": 0,
+    "records_skipped": 0,
+    "unchanged_records": 713,
+    "orphaned_records": 0,
+    "embedded_records": 0,
+    "active_question_rows": 713
+  },
+  "generated_at": "2026-12-09T08:24:44.004078+00:00"
+}
