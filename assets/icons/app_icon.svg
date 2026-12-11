@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#1E4F28"/>
+
+  <circle cx="512" cy="480" r="388" fill="#2D7035"/>
+
+  <path d="M512 190 145 336l367 146 367-146-367-146Z" fill="#E0AE45"/>
+  <path d="m244 375 268 107 268-107v35c0 26-15 49-39 59l-229 97-229-97c-24-10-39-33-39-59v-35Z" fill="#F2C866"/>
+  <path d="M782 350v151" fill="none" stroke="#F7F8F5" stroke-linecap="round" stroke-width="18"/>
+  <circle cx="782" cy="513" r="24" fill="#D95B43"/>
+
+  <path d="M176 522c116-85 229-75 336-13v297c-107-62-220-72-336 13V522Z" fill="#F7F8F5"/>
+  <path d="M848 522c-116-85-229-75-336-13v297c107-62 220-72 336 13V522Z" fill="#FFFFFF"/>
+  <path d="M512 510v296" fill="none" stroke="#D7E2D9" stroke-linecap="round" stroke-width="18"/>
+
+  <path d="M227 575c75-39 148-37 219-10M227 637c75-39 148-37 219-10M227 699c75-39 148-37 219-10" fill="none" stroke="#C9D8CC" stroke-linecap="round" stroke-width="17"/>
+  <path d="M578 565c71-27 144-29 219 10M578 627c71-27 144-29 219 10M578 689c71-27 144-29 219 10" fill="none" stroke="#C9D8CC" stroke-linecap="round" stroke-width="17"/>
+
+  <path d="m685 745 45-18v103l-45-21-45 21V727l45 18Z" fill="#D95B43"/>
+  <path d="m685 745 45-18v32l-45 19-45-19v-32l45 18Z" fill="#F2C866"/>
+  <path d="m685 778 45-19v32l-45 19-45-19v-32l45 19Z" fill="#2D7035"/>
+
+  <path d="m327 263 14 36 38 2-29 24 10 37-33-21-33 21 10-37-29-24 38-2 14-36Z" fill="#FFFFFF"/>
+  <circle cx="232" cy="412" r="13" fill="#D95B43"/>
+  <circle cx="798" cy="430" r="13" fill="#F2C866"/>
+
+  <circle cx="786" cy="590" r="91" fill="#E0AE45"/>
+  <path d="M715 558c0-17 14-31 31-31h80c17 0 31 14 31 31v48c0 17-14 31-31 31h-36l-31 25v-25h-13c-17 0-31-14-31-31v-48Z" fill="#FFFFFF" stroke="#1E4F28" stroke-width="10"/>
+  <path d="m756 555 6 14 15 1-12 9 5 15-14-9-13 9 5-15-12-9 15-1 5-14Z" fill="#2D7035"/>
+  <text x="815" y="600" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="29" font-weight="800" fill="#1E4F28">AI</text>
+</svg>
