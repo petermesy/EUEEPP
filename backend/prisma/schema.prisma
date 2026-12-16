@@ -1,0 +1,246 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum UserRole {
+  STUDENT
+  ADMIN
+  CONTENT_MANAGER
+  SUPPORT_REVIEWER
+}
+
+enum UserStatus {
+  PENDING_EMAIL_VERIFICATION
+  PENDING_ADMIN_APPROVAL
+  PENDING_PAYMENT
+  ACTIVE
+  SUSPENDED
+}
+
+enum PaymentReceiptStatus {
+  AWAITING_RECEIPT
+  VERIFYING
+  PENDING_REVIEW
+  APPROVED
+  REJECTED
+  CANCELLED
+}
+
+enum OtpPurpose {
+  EMAIL_VERIFICATION
+  PASSWORD_RESET
+}
+
+enum StudyMaterialType {
+  TEXTBOOK
+  QUESTION_PAPER
+}
+
+enum QuestionReviewStatus {
+  NEEDS_REVIEW
+  PUBLISHED
+  ARCHIVED
+}
+
+model User {
+  id            String         @id @default(uuid()) @db.Uuid
+  name          String         @db.VarChar(160)
+  phone         String         @unique @db.VarChar(16)
+  email         String         @unique @db.VarChar(254)
+  address       String         @db.VarChar(300)
+  school        String         @db.VarChar(200)
+  passwordHash  String         @db.VarChar(100)
+  hasPaidAccess Boolean        @default(false)
+  role          UserRole       @default(STUDENT)
+  status        UserStatus     @default(PENDING_EMAIL_VERIFICATION)
+  createdAt     DateTime       @default(now())
+  updatedAt     DateTime       @updatedAt
+  sessions      AuthSession[]
+  otpChallenges OtpChallenge[]
+  aiChatConversations AiChatConversation[]
+  uploadedStudyMaterials StudyMaterial[]
+  paymentReceipts PaymentReceipt[]
+
+  @@index([status, createdAt])
+  @@map("users")
+}
+
+model AppSetting {
+  key       String   @id @db.VarChar(100)
+  value     String   @db.VarChar(500)
+  updatedAt DateTime @updatedAt
+
+  @@map("app_settings")
+}
+
+model GuestUsage {
+  id              String   @id @default(uuid()) @db.Uuid
+  identityHash    String   @db.Char(64)
+  usageDate       DateTime @db.Date
+  aiQuestions     Int      @default(0)
+  sampleExercises Int      @default(0)
+  updatedAt       DateTime @updatedAt
+
+  @@unique([identityHash, usageDate])
+  @@index([usageDate])
+  @@map("guest_usage")
+}
+
+model PaymentReceipt {
+  id                    String               @id @default(uuid()) @db.Uuid
+  userId                String               @db.Uuid
+  referenceHash         String               @unique @db.Char(64)
+  status                PaymentReceiptStatus @default(AWAITING_RECEIPT)
+  telegramUserId        String?              @db.VarChar(32)
+  telegramFileId        String?              @db.VarChar(512)
+  telegramFileUniqueId  String?              @db.VarChar(256)
+  telegramFileType      String?              @db.VarChar(32)
+  originalFileName      String?              @db.VarChar(255)
+  submittedAt           DateTime?
+  reviewedAt            DateTime?
+  reviewedByTelegramId  String?              @db.VarChar(32)
+  verificationBank      String?              @db.VarChar(20)
+  verificationTransactionHash String?        @unique @db.Char(64)
+  verifyEtRequestId      String?              @unique @db.VarChar(64)
+  verificationAmountEtb String?              @db.VarChar(32)
+  verificationCurrency  String?              @db.VarChar(8)
+  verificationMessage   String?              @db.VarChar(500)
+  createdAt             DateTime             @default(now())
+  updatedAt             DateTime             @updatedAt
+  user                  User                 @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([status, createdAt])
+  @@index([userId, createdAt])
+  @@map("payment_receipts")
+}
+
+model AuthSession {
+  id          String    @id @default(uuid()) @db.Uuid
+  userId      String    @db.Uuid
+  refreshHash String    @unique @db.Char(64)
+  expiresAt   DateTime
+  revokedAt   DateTime?
+  createdAt   DateTime  @default(now())
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, revokedAt])
+  @@index([expiresAt])
+  @@map("auth_sessions")
+}
+
+model AiChatConversation {
+  id        String         @id @db.Uuid
+  userId    String         @db.Uuid
+  title     String         @db.VarChar(160)
+  createdAt DateTime       @default(now())
+  updatedAt DateTime       @updatedAt
+  user      User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  messages  AiChatMessage[]
+
+  @@index([userId, updatedAt])
+  @@map("ai_chat_conversations")
+}
+
+model AiChatMessage {
+  id             String            @id @db.Uuid
+  conversationId String            @db.Uuid
+  role           String            @db.VarChar(16)
+  content        String            @db.Text
+  citations      Json?
+  createdAt      DateTime          @default(now())
+  conversation  AiChatConversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+
+  @@index([conversationId, createdAt])
+  @@map("ai_chat_messages")
+}
+
+model OtpChallenge {
+  id          String     @id @default(uuid()) @db.Uuid
+  userId      String     @db.Uuid
+  purpose     OtpPurpose
+  otpHash     String     @db.Char(64)
+  expiresAt   DateTime
+  attempts    Int        @default(0)
+  resendCount Int        @default(0)
+  lastSentAt  DateTime   @default(now())
+  verifiedAt  DateTime?
+  consumedAt  DateTime?
+  createdAt   DateTime   @default(now())
+  user        User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, purpose, consumedAt, expiresAt])
+  @@map("otp_challenges")
+}
+
+model StudyMaterial {
+  id                     String            @id @default(uuid()) @db.Uuid
+  title                  String            @db.VarChar(200)
+  type                   StudyMaterialType
+  subject                String            @db.VarChar(100)
+  grade                  String            @db.VarChar(40)
+  examYear               Int?
+  cloudinaryPublicId     String            @unique @db.VarChar(255)
+  fileUrl                String            @db.VarChar(2048)
+  originalFileName       String            @db.VarChar(255)
+  fileSizeBytes          Int
+  uploadedByTelegramId   String?           @db.VarChar(32)
+  uploadedByUserId       String?           @db.Uuid
+  createdAt              DateTime          @default(now())
+  uploadedByUser         User?             @relation(fields: [uploadedByUserId], references: [id], onDelete: SetNull)
+
+  @@index([type, subject, grade])
+  @@index([createdAt])
+  @@index([uploadedByUserId])
+  @@map("study_materials")
+}
+
+model ExamQuestion {
+  id                 String               @id @default(uuid()) @db.Uuid
+  sourceFile         String               @db.VarChar(500)
+  sourceQuestionId   String               @db.VarChar(64)
+  questionNumber     Int?
+  year               Int
+  subject            String               @db.VarChar(100)
+  grade              String?              @db.VarChar(40)
+  topic              String?              @db.VarChar(120)
+  questionText       String               @db.Text
+  choices            Json
+  passage             String?              @db.Text
+  instructions        String?              @db.Text
+  answerKey          String?              @db.VarChar(200)
+  answerKeyVerified  Boolean              @default(false)
+  explanation        String?              @db.Text
+  explanationVerified Boolean             @default(false)
+  sourcePage         Int?
+  hasVisuals         Boolean              @default(false)
+  reviewStatus       QuestionReviewStatus @default(NEEDS_REVIEW)
+  embedding          Json?                @db.JsonB
+  createdAt          DateTime             @default(now())
+  updatedAt          DateTime             @updatedAt
+  images             ExamQuestionImage[]
+
+  @@unique([sourceFile, sourceQuestionId])
+  @@index([reviewStatus, year, subject])
+  @@map("exam_questions")
+}
+
+model ExamQuestionImage {
+  id                 String       @id @default(uuid()) @db.Uuid
+  examQuestionId     String       @db.Uuid
+  label              String?      @db.VarChar(160)
+  choiceLabel        String?      @db.VarChar(4)
+  displayOrder       Int
+  mimeType           String       @db.VarChar(80)
+  cloudinaryPublicId String       @unique @db.VarChar(255)
+  fileUrl            String       @db.VarChar(2048)
+  createdAt          DateTime     @default(now())
+  examQuestion       ExamQuestion @relation(fields: [examQuestionId], references: [id], onDelete: Cascade)
+
+  @@index([examQuestionId, displayOrder])
+  @@map("exam_question_images")
+}
